@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- Default Label Style -->
+    <Style TargetType="Label">
+        <Setter Property="TextColor"
+                Value="{StaticResource PrimaryText}" />
+
+        <Setter Property="FontSize"
+                Value="16" />
+    </Style>
+
+    <!-- Page Title -->
+    <Style x:Key="PageTitle"
+           TargetType="Label">
+
+        <Setter Property="FontSize"
+                Value="32"/>
+
+        <Setter Property="FontAttributes"
+                Value="Bold"/>
+
+        <Setter Property="TextColor"
+                Value="{StaticResource PrimaryBlue}"/>
+
+    </Style>
+
+    <!-- Section Header -->
+    <Style x:Key="SectionHeader"
+           TargetType="Label">
+
+        <Setter Property="FontSize"
+                Value="20"/>
+
+        <Setter Property="FontAttributes"
+                Value="Bold"/>
+
+    </Style>
+
+    <!-- Subtitle -->
+    <Style x:Key="Subtitle"
+           TargetType="Label">
+
+        <Setter Property="FontSize"
+                Value="14"/>
+
+        <Setter Property="TextColor"
+                Value="{StaticResource SecondaryText}"/>
+
+    </Style>
+
+    <!-- Dashboard Cards -->
+    <Style TargetType="Frame">
+
+        <Setter Property="CornerRadius"
+                Value="18"/>
+
+        <Setter Property="Padding"
+                Value="18"/>
+
+        <Setter Property="BackgroundColor"
+                Value="{StaticResource CardBackground}"/>
+
+    </Style>
+
+    <!-- Search Button -->
+    <Style TargetType="Button">
+
+        <Setter Property="BackgroundColor"
+                Value="{StaticResource PrimaryBlue}"/>
+
+        <Setter Property="TextColor"
+                Value="White"/>
+
+        <Setter Property="CornerRadius"
+                Value="12"/>
+
+        <Setter Property="Padding"
+                Value="15,10"/>
+
+    </Style>
+
+</ResourceDictionary>

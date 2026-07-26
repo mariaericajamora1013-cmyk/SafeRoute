@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SafeRoute.Views.DashboardPage"
+    BackgroundColor="#F5F7FA">
+
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="20">
+
+
+            <Label
+    Text="SafeRoute"
+    FontSize="32"
+    FontAttributes="Bold"
+    TextColor="#2563EB"/>
+
+            <Label
+    Text="Travel Intelligence Dashboard"
+    FontSize="18"
+    TextColor="Black"/>
+
+            <!--<Label
+    Text="SafeRoute"
+    Style="{StaticResource PageTitle}"/>
+
+            <Label
+    Text="Travel Intelligence Dashboard"
+    Style="{StaticResource Subtitle}"/>-->
+            
+            
+            <!-- Current Location -->
+
+            <Frame
+                CornerRadius="15"
+                BackgroundColor="White"
+                Padding="15">
+
+                <VerticalStackLayout>
+
+                    <Label
+    Text="{Binding CurrentLocation.Address}"
+    FontSize="18"/>
+                </VerticalStackLayout>
+
+            </Frame>
+
+
+
+
+            <!-- Destination Search -->
+            <SearchBar
+    Placeholder="🔍 Search destination..."
+    PlaceholderColor="#9CA3AF"
+    TextColor="#111827"
+    BackgroundColor="White"
+    Margin="0,10"
+    HeightRequest="50"
+    Text="{Binding Destination}"
+    SearchCommand="{Binding SearchDestinationCommand}" />
+
+
+
+
+
+            <!-- Route -->
+
+            <Label
+Text="{Binding Route.DistanceKm,
+StringFormat='Distance: {0} km'}"/>
+
+
+            <Label
+Text="{Binding Route.TravelHours,
+StringFormat='Hours: {0}'}"/>
+
+
+            <Label
+Text="{Binding Route.TravelMinutes,
+StringFormat='Minutes: {0}'}"/>
+
+
+
+
+
+            <!-- Weather -->
+
+            <Frame
+                CornerRadius="15"
+                BackgroundColor="White"
+                Padding="15">
+
+
+                <VerticalStackLayout>
+
+
+                    <Label
+                        Text="☀ Weather"
+                        FontSize="20"
+                        FontAttributes="Bold"/>
+
+
+                    <Label
+                        Text="{Binding Weather.Condition}"/>
+
+
+                    <Label
+                        Text="{Binding Weather.Temperature, StringFormat='{0}°C'}"/>
+
+
+                    <Label
+                        Text="{Binding Weather.Humidity, StringFormat='Humidity: {0}%'}"/>
+
+
+                </VerticalStackLayout>
+
+
+            </Frame>
+
+
+
+
+
+
+            <!-- Safety -->
+
+            <Frame
+                CornerRadius="15"
+                BackgroundColor="White"
+                Padding="15">
+
+
+                <VerticalStackLayout>
+
+
+                    <Label
+                        Text="🛡 Safety"
+                        FontSize="20"
+                        FontAttributes="Bold"/>
+
+
+                    <Label
+                        Text="{Binding Safety.Level}"/>
+
+
+                    <Label
+                        Text="{Binding Safety.Message}"/>
+
+
+                </VerticalStackLayout>
+
+
+            </Frame>
+
+
+        </VerticalStackLayout>
+
+
+    </ScrollView>
+
+
+</ContentPage>
